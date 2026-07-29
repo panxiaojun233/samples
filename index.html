@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关灯软件工厂运行状态</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="console-header">
+    <h1>关灯软件工厂运行状态</h1>
+    <p class="subtitle">LIGHTS-OUT SOFTWARE FACTORY · 自动交付控制台</p>
+  </header>
+
+  <main>
+    <section class="stages" aria-label="流水线阶段">
+      <article class="stage done">
+        <span class="stage-index">01</span>
+        <h2>需求进场</h2>
+        <p>任务单已入队，验收标准解析完成。</p>
+        <span class="stage-status">已完成</span>
+      </article>
+      <article class="stage done">
+        <span class="stage-index">02</span>
+        <h2>云端接管</h2>
+        <p>沙箱环境就绪，代理开始自主执行。</p>
+        <span class="stage-status">已完成</span>
+      </article>
+      <article class="stage active">
+        <span class="stage-index">03</span>
+        <h2>编码测试</h2>
+        <p>实现与测试循环运行中，失败自动修复。</p>
+        <span class="stage-status">进行中</span>
+      </article>
+      <article class="stage pending">
+        <span class="stage-index">04</span>
+        <h2>软件出厂</h2>
+        <p>提交、推送并创建草稿 PR 等待评审。</p>
+        <span class="stage-status">待触发</span>
+      </article>
+    </section>
+
+    <section class="logs" aria-label="事件日志">
+      <h2>事件日志</h2>
+      <ol>
+        <li><time>21:02:11</time><span class="level ok">INFO</span>需求进场：任务 #436cd6cc 已受理。</li>
+        <li><time>21:02:34</time><span class="level ok">INFO</span>云端接管：沙箱分支 factory/20260729 已创建。</li>
+        <li><time>21:05:07</time><span class="level warn">TEST</span>编码测试：node --test 通过 1/1 用例。</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="console-footer">
+    <p>© 2026 关灯软件工厂 · 无人值守，持续交付</p>
+  </footer>
+</body>
+</html>
